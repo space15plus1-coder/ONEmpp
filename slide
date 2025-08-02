@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ONE – Slideshow mit Musik</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: black;
+    }
+    iframe {
+      position: absolute;
+      border: none;
+    }
+    #slides {
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 1;
+    }
+    #music {
+      width: 0;
+      height: 0;
+      visibility: hidden;
+    }
+  </style>
+</head>
+<body>
+  <!-- Slideshow -->
+  <iframe
+    id="slides"
+    src="https://docs.google.com/presentation/d/e/2PACX-1vSSvrmikNVhSCu75yiWvf2Gls7VovLA15IdCiUps2o2ZSMbg37FVD6OKTkZh2FnxrWTXAvrEinX1RAq/pub?start=true&loop=true&delayms=3000&rm=minimal"
+    allowfullscreen>
+  </iframe>
+
+  <!-- YouTube music autoplay, hidden -->
+  <iframe
+    id="music"
+    src="https://www.youtube.com/embed/u3-39y8eQ64?autoplay=1&loop=1&playlist=u3-39y8eQ64"
+    allow="autoplay"
+    allowfullscreen>
+  </iframe>
+</body>
+</html>
